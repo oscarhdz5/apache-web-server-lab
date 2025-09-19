@@ -16,7 +16,7 @@ This lab demonstrates how to deploy and manage a basic Apache web server on Linu
 6. Verified default web page response with `curl http://localhost`.
 
 ## Screenshots
-![Apache install](apache-install-command)
+![Apache install](apache-install-command.png)
 ![Apache version](apache2-version.png)
 ![Apache service status](apache2-status.png)
 ![Apache default web page](apache2-localhost.png)
